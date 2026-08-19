@@ -61,6 +61,27 @@ const certificates: Certificate[] = [
     ],
   },
   {
+    id: "4",
+    title: "Python 3.4.3 Training & Certification",
+    issuer: "EduPyramids, SINE, IIT Bombay",
+    imageUrl: "/images/certificates/Python-image.jpg",
+    date: "March 2026",
+    description:
+      "Completed the Python 3.4.3 Training by EduPyramids and SINE, IIT Bombay with a 100% score and 4 academic credits.",
+    longDescription:
+      "Successfully completed the Python 3.4.3 Training offered by EduPyramids and SINE, IIT Bombay, as part of a structured programming training and assessment program conducted at Shah and Anchor Kutchhi Engineering College. The training strengthened my understanding of Python programming and my ability to write and work with Python programs. As part of the certification process, I cleared an online examination conducted remotely from IIT Bombay, achieving an outstanding 100% score in the final assessment and earning 4 academic credits.",
+    credentialUrl: "/images/certificates/Python.pdf",
+    category: "Certification",
+    color: "blue",
+    highlights: [
+      "Completed Python 3.4.3 Training by EduPyramids, SINE, IIT Bombay",
+      "Achieved a 100% score in the certification assessment",
+      "Earned 4 academic credits",
+      "Cleared the online examination conducted remotely from IIT Bombay",
+      "Training organized at Shah and Anchor Kutchhi Engineering College",
+    ],
+  },
+  {
     id: "2",
     title: "Robotics Techno-Connect Competition",
     issuer: "University of Mumbai",

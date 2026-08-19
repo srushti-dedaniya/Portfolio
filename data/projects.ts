@@ -69,6 +69,28 @@ export const projects: Project[] = [
   },
   {
     id: "4",
+    title: "FrameInGoa",
+    slug: "frameingoa",
+    description:
+      "A web-based builder identity generator for Hacker House Goa 2026. Upload a photo, generate a branded profile frame and Builder ID card, and export them as high-quality PNGs.",
+    longDescription:
+      "FrameInGoa is a local-first React application built for Hacker House Goa 2026. Builders can upload a profile photo, generate a 1080x1080 branded profile frame with glass-style caption bars, corner brackets, palm-leaf decorations, and a grain overlay, plus a personalized Builder ID card with a randomized Builder number and title. Images are processed entirely in the browser using html2canvas with 2x supersampling for sharper PNG exports, and a pre-filled X share post is generated from the configured app URL. No accounts, no uploads, no backend.",
+    imageUrl: "/images/certificates/FrameInGoa.jpg",
+    imageAlt: "FrameInGoa Builder Identity Generator",
+    status: "Completed",
+    techStack: ["React", "Vite", "Tailwind CSS", "Framer Motion", "React Router", "html2canvas", "React Dropzone"],
+    category: "Web Platform",
+    featured: true,
+    color: "purple",
+    stats: [
+      { label: "Assets", value: "2" },
+      { label: "Export", value: "2x" },
+    ],
+    githubUrl: "https://github.com/NaikAkshata30/HHGOA",
+    liveUrl: "https://hhgoa-task1-swart.vercel.app/",
+  },
+  {
+    id: "5",
     title: "CivicSmart Portal",
     slug: "civicsmart",
     description:
