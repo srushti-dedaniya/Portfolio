@@ -100,6 +100,25 @@ const certificates: Certificate[] = [
       "Presented at University of Mumbai in collaboration with Janyu Technologies",
     ],
   },
+  {
+    id: "5",
+    title: "ISRO Hackathon 2026",
+    issuer: "Indian Space Research Organisation (ISRO)",
+    imageUrl: "/images/certificates/ISRO-image.jpg",
+    date: "2026",
+    description: "Participated in ISRO Hackathon 2026, developing innovative solutions for space technology challenges organized by the Indian Space Research Organisation.",
+    longDescription: "Competed in the ISRO Hackathon 2026, a prestigious national-level hackathon organized by the Indian Space Research Organisation. The event challenged participants to develop innovative solutions addressing real-world space technology problems. Working alongside top engineering talent from across India, our team built a prototype demonstrating technical capabilities in space applications within the hackathon timeframe.",
+    credentialUrl: "/images/certificates/ISRO Hackathon 2026 Certificate.pdf",
+    category: "Hackathon",
+    color: "orange",
+    highlights: [
+      "Competed in ISRO's national-level hackathon for space technology innovation",
+      "Developed solutions addressing real-world space technology challenges",
+      "Collaborated with top engineering talent from across India",
+      "Built a working prototype within the hackathon timeframe",
+      "Organized by the Indian Space Research Organisation (ISRO)",
+    ],
+  },
 ];
 
 export default function CertificatesMarquee() {
