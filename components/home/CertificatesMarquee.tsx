@@ -119,6 +119,25 @@ const certificates: Certificate[] = [
       "Organized by the Indian Space Research Organisation (ISRO)",
     ],
   },
+  {
+    id: "6",
+    title: "Frontend Arena",
+    issuer: "Frontend Arena",
+    imageUrl: "/images/certificates/Frontend-Arena Certificate.png",
+    date: "2026",
+    description: "Completed the Frontend Arena certification program, demonstrating proficiency in modern frontend development practices and technologies.",
+    longDescription: "Successfully completed the Frontend Arena certification program, a comprehensive training and assessment covering modern frontend development. The program validated expertise in building responsive, performant, and accessible web applications using industry-standard tools and frameworks.",
+    credentialUrl: "/images/certificates/Frontend-Arena Certificate.png",
+    category: "Certification",
+    color: "emerald",
+    highlights: [
+      "Completed Frontend Arena certification program",
+      "Demonstrated proficiency in modern frontend development",
+      "Validated skills in responsive and accessible web development",
+      "Covered industry-standard tools and frameworks",
+      "Certified by Frontend Arena",
+    ],
+  },
 ];
 
 export default function CertificatesMarquee() {
