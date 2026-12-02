@@ -157,6 +157,25 @@ const certificates: Certificate[] = [
       "Organized by SIES College of Arts, Science & Commerce",
     ],
   },
+  {
+    id: "8",
+    title: "Epinoia Hackathon — IIM Indore",
+    issuer: "IIM Indore",
+    imageUrl: "/images/certificates/IIM Indore.jpg",
+    date: "2026",
+    description: "Placed 4th at Epinoia, a national-level hackathon organized by IIM Indore, finishing among the Top 9 national finalists.",
+    longDescription: "Competed in Epinoia, a national-level hackathon organized by Manlit, Atharv Ranbhoomi and IIM Indore. Out of a highly competitive field, our team secured 4th place and was recognized as one of the Top 9 national finalists. The event challenged participants to solve real-world business and technology problems, presenting solutions to a panel of judges from IIM Indore.",
+    credentialUrl: "/images/certificates/IIM Indore Certificate.jpeg",
+    category: "Hackathon",
+    color: "red",
+    highlights: [
+      "Secured 4th place at Epinoia national-level hackathon",
+      "Recognized among the Top 9 national finalists",
+      "Organized by Manlit, Atharv Ranbhoomi and IIM Indore",
+      "Solved real-world business and technology challenges",
+      "Presented the solution to judges from IIM Indore",
+    ],
+  },
 ];
 
 export default function CertificatesMarquee() {
