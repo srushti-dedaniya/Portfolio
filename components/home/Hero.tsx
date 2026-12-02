@@ -80,7 +80,7 @@ export default function Hero() {
               >
                 Full-Stack Developer
               </motion.span>
-              <h1 className="font-display text-display-xl md:text-[5.5rem] leading-[1.05] tracking-tight text-primary">
+              <h1 className="font-display text-display-lg md:text-display-xl lg:text-[5.5rem] leading-[1.05] tracking-tight text-primary">
                 <motion.span
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -201,7 +201,7 @@ export default function Hero() {
 
             {/* Typing Code Block */}
             <motion.div
-              className="absolute bottom-8 left-1/2 -translate-x-1/2 glass-panel px-6 py-4 font-mono text-sm min-w-[340px]"
+              className="absolute bottom-8 left-1/2 -translate-x-1/2 glass-panel px-4 md:px-6 py-3 md:py-4 font-mono text-sm md:min-w-[340px] w-auto max-w-[90vw]"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.2 }}

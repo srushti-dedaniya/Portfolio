@@ -122,7 +122,7 @@ export default function AboutSection() {
               <h3 className="text-muted text-label-md uppercase tracking-widest mb-4">
                 What I Do
               </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
                 {interests.map((item) => (
                   <motion.div
                     key={item.label}

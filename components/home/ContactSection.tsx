@@ -196,7 +196,7 @@ export default function ContactSection() {
                 Currently
               </motion.h3>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 <motion.div
                   variants={fadeInUp}
                   className="flex items-center gap-3 p-4 rounded-xl bg-white/[0.03] border border-white/5 hover:border-accent/30 hover:bg-accent/5 transition-all duration-300"

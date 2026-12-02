@@ -111,4 +111,26 @@ export const projects: Project[] = [
     liveUrl: "#",
     githubUrl: "#",
   },
+  {
+    id: "6",
+    title: "TaskNest",
+    slug: "tasknest",
+    description:
+      "A task management and intern performance portal where faculty assign sprint tasks, fellows submit deliverables, and reviews award XP through a verifiable ledger.",
+    longDescription:
+      "TaskNest is an architectural monograph-grade task management and performance evaluation portal for engineering fellows and research faculty. It features a warm, editorial design system with glassmorphic cards and serif typography. The Node.js/Express backend implements JWT access and refresh tokens, bcrypt password hashing, role-based access control, Zod validation, and a cryptographic email verification protocol using single-use SHA-256 hashed tokens with a 24-hour expiry. Faculty create and assign tasks with XP and deadlines, interns submit repositories and notes, and approved reviews atomically award XP on a performance ledger. It also includes Recharts XP velocity visualizations, notifications, and transactional email delivery via Nodemailer/Resend, backed by a 41-test API verification suite.",
+    imageUrl: "",
+    imageAlt: "TaskNest Task Management & Intern Performance Portal",
+    status: "Completed",
+    techStack: ["React", "Vite", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Recharts"],
+    category: "Web Platform",
+    featured: true,
+    color: "blue",
+    stats: [
+      { label: "API Tests", value: "41" },
+      { label: "Auth", value: "JWT + RBAC" },
+    ],
+    githubUrl: "https://github.com/srushti-dedaniya/TaskNest.git",
+    liveUrl: "https://task-nest-sage.vercel.app/",
+  },
 ];

@@ -32,6 +32,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
         <link
           href="https://api.fontshare.com/v2/css?f[]=geist@400,500,600,700,800&display=swap"
           rel="stylesheet"

@@ -138,6 +138,25 @@ const certificates: Certificate[] = [
       "Certified by Frontend Arena",
     ],
   },
+  {
+    id: "7",
+    title: "SIES College Hackathon",
+    issuer: "SIES College of Arts, Science & Commerce",
+    imageUrl: "/images/certificates/SIES College Photo.jpeg",
+    date: "2026",
+    description: "Participated in the SIES College Hackathon, building innovative solutions and collaborating with peers in a competitive hackathon environment.",
+    longDescription: "Participated in the SIES College Hackathon organized by SIES College of Arts, Science & Commerce. The hackathon provided a platform to showcase technical skills, creativity, and problem-solving abilities while working on real-world challenges in a time-constrained environment. Collaborated with team members to build a working prototype and presented the solution to judges.",
+    credentialUrl: "/images/certificates/SIES College Hackathon Certificate.jpeg",
+    category: "Hackathon",
+    color: "violet",
+    highlights: [
+      "Participated in SIES College Hackathon",
+      "Built innovative solutions under time constraints",
+      "Collaborated with team members on a working prototype",
+      "Presented solution to judges and industry experts",
+      "Organized by SIES College of Arts, Science & Commerce",
+    ],
+  },
 ];
 
 export default function CertificatesMarquee() {
@@ -186,7 +205,7 @@ export default function CertificatesMarquee() {
                     transition={{ duration: 0.7, delay: index * 0.15, ease: [0.4, 0, 0.2, 1] }}
                   >
                     {/* Image Side */}
-                    <div className="flex-1 w-full">
+                    <div className="flex-1 w-full md:max-w-[50%]">
                       <motion.div
                         className="relative rounded-2xl overflow-hidden cursor-pointer group"
                         whileHover={{ scale: 1.02 }}
@@ -252,7 +271,7 @@ export default function CertificatesMarquee() {
                     </div>
 
                     {/* Content Side */}
-                    <div className="flex-1 w-full">
+                    <div className="flex-1 w-full md:max-w-[50%]">
                       <motion.div
                         className="glass-panel p-6 md:p-8 relative overflow-hidden group"
                         whileHover={{ scale: 1.02, borderColor: "rgba(124, 58, 237, 0.4)" }}
