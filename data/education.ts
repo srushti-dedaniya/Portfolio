@@ -8,7 +8,7 @@ export const education: Education[] = [
     startDate: "2024",
     endDate: "2028",
     description:
-      "Currently pursuing BE in Computer Science. Active member of the Coding Club and exploring full-stack development, AI/ML, and open-source contributions.",
+      "Learning the fundamentals in class, then testing them in projects, hackathons, and the Coding Club. Most of what I know came from building after hours.",
   },
   {
     institution: "KJ Somaiya College of Science and Commerce",
@@ -17,7 +17,7 @@ export const education: Education[] = [
     startDate: "2022",
     endDate: "2024",
     description:
-      "Completed 11th and 12th grade in Science stream. Built a strong foundation in Mathematics, Physics, and Chemistry.",
+      "Two years of Science that taught me to break a problem down before trying to solve it. Mathematics and physics did most of the teaching.",
   },
   {
     institution: "St Mary's Malankara High School",
@@ -26,6 +26,6 @@ export const education: Education[] = [
     startDate: "2012",
     endDate: "2022",
     description:
-      "Completed schooling from Nursery to 10th std. Developed early interest in technology and computer science.",
+      "Where the first spark happened — a curiosity about computers that never really went away.",
   },
 ];

@@ -90,14 +90,14 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               <div className="flex items-center gap-3 flex-wrap">
                 {project.status && (
                   <span
-                    className={`px-3 py-1 rounded-full text-xs font-medium ${
+                    className={`px-3 py-1 rounded-full font-label text-xs font-medium ${
                       statusColorMap[project.status]
                     }`}
                   >
                     {project.status}
                   </span>
                 )}
-                <span className="text-muted text-body-sm">
+                <span className="text-muted font-label text-body-sm">
                   {project.category}
                 </span>
               </div>
@@ -105,6 +105,12 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               <h2 className="font-display text-display-md text-primary">
                 {project.title}
               </h2>
+
+              {project.tagline && (
+                <p className="text-accent font-label text-body-lg font-medium -mt-3">
+                  {project.tagline}
+                </p>
+              )}
 
               <p className="text-secondary text-body-lg leading-relaxed">
                 {project.longDescription || project.description}
@@ -127,7 +133,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
               <div>
                 <span className="text-muted text-label-md uppercase tracking-widest block mb-3">
-                  Tech Stack
+                  Built With
                 </span>
                 <div className="flex flex-wrap gap-2">
                   {project.techStack.map((tech) => (
@@ -149,7 +155,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                     <span className="material-symbols-outlined text-lg">
                       arrow_outward
                     </span>
-                    Live Demo
+                    Open Live Build
                   </a>
                 )}
                 {project.githubUrl && (
@@ -162,7 +168,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                     <span className="material-symbols-outlined text-lg">
                       code
                     </span>
-                    GitHub
+                    Read the Code
                   </a>
                 )}
                 {project.downloadUrl && (
@@ -174,7 +180,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                     <span className="material-symbols-outlined text-lg">
                       download
                     </span>
-                    Download APK
+                    Get the APK
                   </a>
                 )}
               </div>

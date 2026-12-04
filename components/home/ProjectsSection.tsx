@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { staggerContainer, fadeInUp } from "@/lib/animations";
 import { projects } from "@/data/projects";
@@ -20,8 +21,32 @@ const statusColorMap = {
   Completed: "bg-accent/20 text-accent",
 };
 
-export default function ProjectsSection() {
+interface ProjectsSectionProps {
+  limit?: number;
+  showFilters?: boolean;
+  showViewAll?: boolean;
+}
+
+export default function ProjectsSection({
+  limit,
+  showFilters = false,
+  showViewAll = false,
+}: ProjectsSectionProps) {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [activeCategory, setActiveCategory] = useState("All");
+
+  const categories = useMemo(
+    () => ["All", ...Array.from(new Set(projects.map((project) => project.category)))],
+    []
+  );
+
+  const visibleProjects = useMemo(() => {
+    const filtered =
+      activeCategory === "All"
+        ? projects
+        : projects.filter((project) => project.category === activeCategory);
+    return limit ? filtered.slice(0, limit) : filtered;
+  }, [activeCategory, limit]);
 
   return (
     <>
@@ -35,15 +60,40 @@ export default function ProjectsSection() {
         >
           <motion.div variants={fadeInUp} className="mb-16">
             <span className="text-accent font-label text-label-lg uppercase tracking-widest block mb-4">
-              Projects
+              Selected Work
             </span>
             <h2 className="font-display text-display-lg md:text-display-xl text-primary">
-              Things I&apos;ve Built
+              Built to Be Used
             </h2>
           </motion.div>
 
+          {showFilters && (
+            <motion.div
+              variants={fadeInUp}
+              className="flex flex-wrap gap-3 mb-10 -mt-6"
+            >
+              {categories.map((category) => {
+                const active = category === activeCategory;
+                return (
+                  <button
+                    key={category}
+                    type="button"
+                    onClick={() => setActiveCategory(category)}
+                    className={`px-4 py-2 rounded-full text-body-sm font-medium border transition-all duration-300 ${
+                      active
+                        ? "bg-accent/20 text-accent border-accent/40"
+                        : "bg-white/[0.03] text-secondary border-white/5 hover:border-accent/30 hover:text-primary"
+                    }`}
+                  >
+                    {category}
+                  </button>
+                );
+              })}
+            </motion.div>
+          )}
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {projects.map((project, index) => (
+            {visibleProjects.map((project, index) => (
               <motion.article
                 key={project.id}
                 variants={fadeInUp}
@@ -73,14 +123,14 @@ export default function ProjectsSection() {
                   <div className="flex items-center gap-3">
                     {project.status && (
                       <span
-                        className={`px-3 py-1 rounded-full text-xs font-medium ${
+                        className={`px-3 py-1 rounded-full font-label text-xs font-medium ${
                           statusColorMap[project.status]
                         }`}
                       >
                         {project.status}
                       </span>
                     )}
-                    <span className="text-muted text-body-sm">
+                    <span className="text-muted font-label text-body-sm">
                       {project.category}
                     </span>
                   </div>
@@ -88,6 +138,12 @@ export default function ProjectsSection() {
                   <h3 className="font-display text-display-sm text-primary">
                     {project.title}
                   </h3>
+
+                  {project.tagline && (
+                    <p className="text-accent font-label text-body-sm font-medium -mt-2">
+                      {project.tagline}
+                    </p>
+                  )}
 
                   <p className="text-secondary text-body-sm leading-relaxed line-clamp-3">
                     {project.description}
@@ -117,7 +173,7 @@ export default function ProjectsSection() {
                   )}
 
                   <div className="flex items-center gap-2 text-accent text-body-sm mt-2 font-medium">
-                    <span>View Details</span>
+                    <span>Open the Build</span>
                     <span className="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">
                       arrow_forward
                     </span>
@@ -126,6 +182,17 @@ export default function ProjectsSection() {
               </motion.article>
             ))}
           </div>
+
+          {showViewAll && (
+            <motion.div variants={fadeInUp} className="flex justify-center mt-12">
+              <Link href="/projects" className="btn-outline">
+                See Every Build
+                <span className="material-symbols-outlined text-lg">
+                  arrow_forward
+                </span>
+              </Link>
+            </motion.div>
+          )}
         </motion.div>
       </section>
 

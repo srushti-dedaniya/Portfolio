@@ -33,10 +33,10 @@ const config: Config = {
         section: "100px",
       },
       fontFamily: {
-        display: ["Space Grotesk", "sans-serif"],
-        body: ["Hanken Grotesk", "sans-serif"],
-        label: ["Geist", "sans-serif"],
-        mono: ["Geist Mono", "monospace"],
+        display: ["var(--font-space-grotesk)", "Space Grotesk", "sans-serif"],
+        body: ["var(--font-manrope)", "Manrope", "sans-serif"],
+        label: ["var(--font-sora)", "Sora", "sans-serif"],
+        mono: ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "monospace"],
       },
       fontSize: {
         "display-xl": ["5rem", { lineHeight: "1.05", letterSpacing: "-0.03em", fontWeight: "700" }],

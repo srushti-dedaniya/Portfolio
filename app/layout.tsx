@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Hanken_Grotesk } from "next/font/google";
+import { Space_Grotesk, Manrope, Sora } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageTransition from "@/components/layout/PageTransition";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -11,17 +12,34 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
-const hankenGrotesk = Hanken_Grotesk({
+const manrope = Manrope({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-hanken-grotesk",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-manrope",
+  display: "swap",
+});
+
+const sora = Sora({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sora",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Srushti Dedaniya | Full-Stack Developer Portfolio",
+  title: "Srushti Dedaniya | Full-Stack Developer & Builder",
   description:
-    "Full-Stack Developer specializing in UI/UX, Web Apps, and Mobile Apps. Building clean, fast, and user-friendly digital experiences.",
+    "Srushti Dedaniya is a Computer Engineering student and full-stack developer building web, Android, and AI products — from first sketch to working software.",
+  authors: [{ name: "Srushti Dedaniya" }],
+  keywords: [
+    "Srushti Dedaniya",
+    "Full-Stack Developer",
+    "Portfolio",
+    "Web Developer",
+    "Android Developer",
+    "React",
+    "Next.js",
+  ],
 };
 
 export default function RootLayout({
@@ -34,19 +52,23 @@ export default function RootLayout({
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
         <link
-          href="https://api.fontshare.com/v2/css?f[]=geist@400,500,600,700,800&display=swap"
-          rel="stylesheet"
-        />
-        <link
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
           rel="stylesheet"
         />
       </head>
       <body
-        className={`${spaceGrotesk.variable} ${hankenGrotesk.variable} font-body bg-background text-primary antialiased`}
+        className={`${spaceGrotesk.variable} ${manrope.variable} ${sora.variable} font-body bg-background text-primary antialiased`}
       >
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-full focus:bg-accent focus:text-white"
+        >
+          Skip to content
+        </a>
         <Navbar />
-        <main>{children}</main>
+        <main id="main-content">
+          <PageTransition>{children}</PageTransition>
+        </main>
         <Footer />
       </body>
     </html>

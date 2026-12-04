@@ -2,6 +2,7 @@ export interface Project {
   id: string;
   title: string;
   slug: string;
+  tagline?: string;
   description: string;
   longDescription: string;
   imageUrl: string;

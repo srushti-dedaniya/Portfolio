@@ -6,15 +6,15 @@ import { timeline } from "@/data/timeline";
 import { education } from "@/data/education";
 
 const interests = [
-  { icon: "code", label: "Web Development" },
-  { icon: "phone_android", label: "Android Dev" },
-  { icon: "psychology", label: "Artificial Intelligence" },
+  { icon: "code", label: "Full-Stack Web" },
+  { icon: "phone_android", label: "Android Apps" },
+  { icon: "psychology", label: "Applied AI" },
   { icon: "query_stats", label: "Machine Learning" },
   { icon: "translate", label: "NLP" },
   { icon: "sensors", label: "IoT" },
 ];
 
-const journeyIcons = ["school", "science", "terminal", "web"];
+const journeyIcons = ["school", "science", "terminal", "web", "rocket_launch"];
 
 export default function AboutSection() {
   return (
@@ -65,10 +65,10 @@ export default function AboutSection() {
             {/* Quick Stats below image */}
             <motion.div variants={fadeInUp} className="grid grid-cols-2 gap-4 mt-6">
               {[
-                { label: "Projects", value: "4+" },
-                { label: "Hackathons", value: "2+" },
-                { label: "Technologies", value: "10+" },
-                { label: "Certifications", value: "2+" },
+                { label: "Projects Built", value: "6" },
+                { label: "Hackathons Entered", value: "6" },
+                { label: "Core Technologies", value: "10+" },
+                { label: "Certifications", value: "2" },
               ].map((stat) => (
                 <motion.div
                   key={stat.label}
@@ -90,37 +90,46 @@ export default function AboutSection() {
           <div className="flex flex-col gap-8">
             <motion.div variants={fadeInUp}>
               <span className="text-accent font-label text-label-lg uppercase tracking-widest block mb-4">
-                About Me
+                Who I Am
               </span>
               <h2 className="font-display text-display-lg md:text-display-xl text-primary">
-                ABOUT <span className="text-accent">ME</span>
+                THE STORY <span className="text-accent">SO FAR</span>
               </h2>
             </motion.div>
 
             <motion.div variants={fadeInUp} className="flex flex-col gap-5">
               <p className="text-secondary text-body-xl leading-relaxed">
-                Hi, I&apos;m <span className="text-primary font-semibold">Srushti Dedaniya</span>.
+                I&apos;m <span className="text-primary font-semibold">Srushti Dedaniya</span> — a builder
+                before I had the title.
               </p>
               <p className="text-secondary text-body-lg leading-relaxed">
-                I&apos;m a Computer Engineering student passionate about building things that
-                make a real difference. I love turning complex problems into simple,
-                beautiful, and intuitive solutions.
+                I chose Computer Engineering because I wanted to know how the things I
+                used every day actually worked. That curiosity turned into a habit: take
+                an idea, break it into pieces, and keep going until it runs.
               </p>
               <p className="text-secondary text-body-lg leading-relaxed">
-                I enjoy building real-world applications that solve practical problems.
-                My interests include creating full-stack web applications, AI-powered
-                solutions, mobile applications, and participating in hackathons.
+                Most of my work lives where the interface meets the logic — React on the
+                front, Node or Django behind it, and a database doing the quiet work in
+                the middle. I care about the parts users never see: the loading state,
+                the failed request, the query that gets slow once real data shows up.
               </p>
               <p className="text-secondary text-body-lg leading-relaxed">
-                I believe in continuous learning and enjoy exploring new technologies
-                through projects, competitions, and collaborative development.
+                I&apos;ve built full-stack platforms, an Android app for local repair
+                shops, and AI tools for urban heat and ocean awareness. I&apos;ve also
+                spent plenty of weekends in hackathons, where scope is tight, feedback
+                is immediate, and shipping beats perfection.
+              </p>
+              <p className="text-secondary text-body-lg leading-relaxed">
+                I&apos;m still at the beginning, and that&apos;s the part I enjoy
+                most — there&apos;s always another system to understand, another bug
+                to chase, and another way to make something work better.
               </p>
             </motion.div>
 
             {/* What I Do - Icon Cards */}
             <motion.div variants={fadeInUp}>
               <h3 className="text-muted text-label-md uppercase tracking-widest mb-4">
-                What I Do
+                What I Build
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
                 {interests.map((item) => (
@@ -156,7 +165,7 @@ export default function AboutSection() {
           <div className="flex items-center gap-4 mb-8">
             <span className="material-symbols-outlined text-accent text-3xl">school</span>
             <h3 className="font-display text-display-sm text-primary">
-              Education
+              The Foundation
             </h3>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -199,7 +208,7 @@ export default function AboutSection() {
           <div className="flex items-center gap-4 mb-12">
             <span className="material-symbols-outlined text-accent text-3xl">timeline</span>
             <h3 className="font-display text-display-sm text-primary">
-              My Journey
+              How I Got Here
             </h3>
           </div>
 

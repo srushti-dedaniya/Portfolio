@@ -47,14 +47,14 @@ export default function ContactSection() {
             Contact
           </span>
           <h2 className="font-display text-display-lg md:text-display-xl text-primary">
-            Let&apos;s Work Together
+            Have Something Worth Building?
           </h2>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           <motion.div variants={fadeInUp}>
             <h3 className="font-display text-display-sm text-primary mb-6">
-              Core Expertise
+              What I Bring
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {skillCategories.map((cat) => (
@@ -78,17 +78,23 @@ export default function ContactSection() {
               ))}
             </div>
 
-            <div className="mt-8 flex gap-4">
+            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3">
               {socialLinks.map((link) => (
                 <a
                   key={link.name}
                   href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="glass-panel-sm w-12 h-12 flex items-center justify-center hover:-translate-y-1 hover:border-accent/30 transition-all duration-300"
+                  aria-label={link.name}
+                  className="glass-panel-sm flex items-center gap-3 px-4 py-3 hover:-translate-y-1 hover:border-accent/30 transition-all duration-300"
                 >
-                  <span className="material-symbols-outlined text-accent text-xl">
-                    {link.icon}
+                  <span className="w-9 h-9 rounded-full bg-accent/15 text-accent flex items-center justify-center flex-shrink-0">
+                    <span className="material-symbols-outlined text-lg">
+                      {link.icon}
+                    </span>
+                  </span>
+                  <span className="text-secondary text-body-sm font-medium">
+                    {link.name}
                   </span>
                 </a>
               ))}
@@ -97,22 +103,23 @@ export default function ContactSection() {
 
           <motion.div variants={fadeInUp}>
             <h3 className="font-display text-display-sm text-primary mb-6">
-              Get In Touch
+              Start the Conversation
             </h3>
             <p className="text-secondary text-body-lg mb-8">
-              Have a project in mind, a question, or just want to say hello?
-              I&apos;d love to hear from you.
+              If you&apos;re hiring, building something ambitious, or stuck on a
+              problem worth talking through, my inbox is open. You&apos;ll get a
+              real reply, not a template.
             </p>
 
             <form ref={formRef} onSubmit={handleSubmit} className="flex flex-col gap-5">
               <div className="flex flex-col gap-2">
                 <label className="text-muted text-label-md uppercase tracking-widest">
-                  Your Name
+                  Name
                 </label>
                 <input
                   type="text"
                   name="from_name"
-                  placeholder="John Doe"
+                  placeholder="Your name"
                   required
                   className="input-field"
                 />
@@ -120,12 +127,12 @@ export default function ContactSection() {
 
               <div className="flex flex-col gap-2">
                 <label className="text-muted text-label-md uppercase tracking-widest">
-                  Email Address
+                  Email
                 </label>
                 <input
                   type="email"
                   name="from_email"
-                  placeholder="john@example.com"
+                  placeholder="you@example.com"
                   required
                   className="input-field"
                 />
@@ -133,11 +140,11 @@ export default function ContactSection() {
 
               <div className="flex flex-col gap-2 flex-grow">
                 <label className="text-muted text-label-md uppercase tracking-widest">
-                  Your Message
+                  Message
                 </label>
                 <textarea
                   name="message"
-                  placeholder="Tell me about your project or just say hi..."
+                  placeholder="Tell me what you're building, what's stuck, or what you're hiring for."
                   rows={5}
                   required
                   className="input-field resize-none flex-grow"
@@ -151,7 +158,7 @@ export default function ContactSection() {
               >
                 {status === "idle" && (
                   <>
-                    Send Message
+                    Send It Over
                     <span className="material-symbols-outlined">send</span>
                   </>
                 )}
@@ -166,13 +173,13 @@ export default function ContactSection() {
                 {status === "sent" && (
                   <>
                     <span className="material-symbols-outlined">check_circle</span>
-                    Message Sent!
+                    Sent — talk soon.
                   </>
                 )}
                 {status === "error" && (
                   <>
                     <span className="material-symbols-outlined">error</span>
-                    Failed to send. Try again.
+                    That didn&apos;t send. Try again.
                   </>
                 )}
               </button>
@@ -193,7 +200,7 @@ export default function ContactSection() {
                 className="font-display text-display-sm text-primary mb-6 flex items-center gap-3"
               >
                 <span className="w-1.5 h-6 rounded-full bg-accent" />
-                Currently
+                Right Now
               </motion.h3>
 
 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -227,7 +234,7 @@ export default function ContactSection() {
                   <span className="w-10 h-10 rounded-full bg-accent/15 text-accent flex items-center justify-center flex-shrink-0">
                     <span className="material-symbols-outlined text-xl">work</span>
                   </span>
-                  <span className="text-secondary text-body-lg">Open to Internships</span>
+                  <span className="text-secondary text-body-lg">Open to internships &amp; collaborations</span>
                 </motion.div>
 
                 <motion.div
@@ -238,7 +245,7 @@ export default function ContactSection() {
                   <span className="w-10 h-10 rounded-full bg-accent/15 text-accent flex items-center justify-center flex-shrink-0">
                     <span className="material-symbols-outlined text-xl">bolt</span>
                   </span>
-                  <span className="text-secondary text-body-lg">Building AI & Android Projects</span>
+                  <span className="text-secondary text-body-lg">Building across web, Android &amp; AI</span>
                 </motion.div>
               </div>
 

@@ -1,6 +1,6 @@
 export const SITE_NAME = "Srushti Dedaniya";
 export const SITE_DESCRIPTION =
-  "Full-Stack Developer specializing in UI/UX, Web Apps, and Mobile Apps.";
+  "Computer Engineering student and full-stack developer building web, Android, and AI products that hold up in the real world.";
 export const SITE_URL = "https://srushtidedaniya.com";
 
 export const NAV_LINKS = [
@@ -11,4 +11,4 @@ export const NAV_LINKS = [
   { label: "Contact", href: "#contact" },
 ];
 
-export const EMAIL = "srushti@example.com";
+export const EMAIL = "srushtidedaniya@gmail.com";

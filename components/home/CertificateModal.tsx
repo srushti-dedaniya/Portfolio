@@ -91,7 +91,7 @@ export default function CertificateModal({ certificate, onClose }: CertificateMo
             <div className="p-8 flex flex-col gap-6">
               <div className="flex items-center gap-3 flex-wrap">
                 <span
-                  className={`px-3 py-1 rounded-full text-xs font-medium ${
+                  className={`px-3 py-1 rounded-full font-label text-xs font-medium ${
                     categoryColorMap[certificate.category] || "bg-accent/20 text-accent"
                   }`}
                 >

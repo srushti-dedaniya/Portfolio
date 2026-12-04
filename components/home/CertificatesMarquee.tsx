@@ -19,24 +19,24 @@ export interface Certificate {
   highlights: string[];
 }
 
-const certificates: Certificate[] = [
+export const certificates: Certificate[] = [
   {
     id: "1",
     title: "HackFusion 2026",
     issuer: "IEEE UMIT × SPIT Hackathon",
     imageUrl: "/images/certificates/HackFusion_image.jpeg",
     date: "2026",
-    description: "Built SiteOps — a platform to streamline site operations, improve team coordination, and manage projects efficiently in a 36-hour hackathon.",
-    longDescription: "At HackFusion 2026, a 36-hour hackathon organized by IEEE UMIT and SPIT, our team built SiteOps — a comprehensive platform designed to streamline site operations. The project focused on improving team coordination, real-time task tracking, and efficient project management. We tackled real-world logistics challenges and delivered a working prototype under tight deadlines, competing against 50+ teams.",
+    description: "36 hours, 50+ teams, and one question: how do you keep a site running without the chaos? We answered with SiteOps.",
+    longDescription: "HackFusion 2026 was a 36-hour sprint organized by IEEE UMIT and SPIT. Our team built SiteOps, a platform for site operations that keeps teams coordinated with real-time task tracking and project visibility. With 50+ teams in the room, the challenge was not just writing features — it was deciding which ones mattered before the clock ran out.",
     credentialUrl: "/images/certificates/Hackfusion.jpg",
     category: "Hackathon",
     color: "emerald",
     highlights: [
-      "Built SiteOps — a real-time site operations management platform",
-      "Enabled team coordination, task tracking, and project management",
-      "Developed a full-stack working prototype in just 36 hours",
+      "Built SiteOps, a real-time site operations platform",
+      "Shipped a full-stack working prototype in 36 hours",
+      "Focused on coordination, task tracking, and project visibility",
       "Competed against 50+ teams at a state-level hackathon",
-      "Organized by IEEE UMIT and SPIT — one of the largest hackathons in the region",
+      "Organized by IEEE UMIT and SPIT",
     ],
   },
   {
@@ -46,18 +46,18 @@ const certificates: Certificate[] = [
     imageUrl: "/images/certificates/Codeamble_image.jpeg",
     date: "2026",
     description:
-      "Participated in Codeamble 2026, a national-level 24-hour hackathon organized by ZEN Club at A. C. Patil College of Engineering, Kharghar, Navi Mumbai, competing against 120+ teams to build impactful, real-world solutions.",
+      "A national-level 24-hour innovation marathon that took us from an online technical blueprint to a live finale in Navi Mumbai.",
     longDescription:
-      "Codeamble 2026 is a prestigious national-level innovation marathon organized by the Zone of Engineering Innovators (ZEN). The event followed a rigorous multi-stage elimination process — from an online technical blueprinting phase to a high-intensity 24-hour physical finale at A. C. Patil College of Engineering, Kharghar, Navi Mumbai. Our team worked through the full hackathon funnel, building a working prototype within the 24-hour coding marathon and competing against 120+ teams from across India.",
+      "Codeamble 2026, organized by the Zone of Engineering Innovators (ZEN), ran a multi-stage funnel: an online technical blueprinting round first, then a 24-hour physical finale at A. C. Patil College of Engineering in Kharghar, Navi Mumbai. Our team carried a working prototype through the full process, competing against 120+ teams from across India with a ₹5,00,000+ prize pool on the line.",
     credentialUrl: "/images/certificates/Codeamble.jpg",
     category: "Hackathon",
     color: "purple",
     highlights: [
-      "Competed in a national-level 24-hour hackathon with a prize pool of ₹5,00,000+",
-      "Advanced through online rounds and the offline grand finale at Navi Mumbai",
-      "Built a working prototype within the 24-hour coding marathon",
+      "Competed in a national-level 24-hour hackathon",
+      "Cleared the online round and the offline grand finale in Navi Mumbai",
+      "Built a working prototype inside the 24-hour marathon",
       "Competed against 120+ teams from across India",
-      "Organized by Zone of Engineering Innovators (ZEN) with industry mentorship",
+      "Organized by Zone of Engineering Innovators (ZEN)",
     ],
   },
   {
@@ -67,18 +67,18 @@ const certificates: Certificate[] = [
     imageUrl: "/images/certificates/Python-image.jpg",
     date: "March 2026",
     description:
-      "Completed the Python 3.4.3 Training by EduPyramids and SINE, IIT Bombay with a 100% score and 4 academic credits.",
+      "A structured Python training that ended with a 100% score and 4 academic credits.",
     longDescription:
-      "Successfully completed the Python 3.4.3 Training offered by EduPyramids and SINE, IIT Bombay, as part of a structured programming training and assessment program conducted at Shah and Anchor Kutchhi Engineering College. The training strengthened my understanding of Python programming and my ability to write and work with Python programs. As part of the certification process, I cleared an online examination conducted remotely from IIT Bombay, achieving an outstanding 100% score in the final assessment and earning 4 academic credits.",
+      "Completed the Python 3.4.3 Training by EduPyramids and SINE, IIT Bombay, run at Shah and Anchor Kutchhi Engineering College. The program covered Python fundamentals through applied problem solving, and the final assessment was an online exam conducted remotely from IIT Bombay. I scored 100% and earned 4 academic credits.",
     credentialUrl: "/images/certificates/Python.pdf",
     category: "Certification",
     color: "blue",
     highlights: [
-      "Completed Python 3.4.3 Training by EduPyramids, SINE, IIT Bombay",
-      "Achieved a 100% score in the certification assessment",
+      "Completed Python 3.4.3 Training by EduPyramids and SINE, IIT Bombay",
+      "Scored 100% in the final assessment",
       "Earned 4 academic credits",
-      "Cleared the online examination conducted remotely from IIT Bombay",
-      "Training organized at Shah and Anchor Kutchhi Engineering College",
+      "Cleared an online exam conducted remotely from IIT Bombay",
+      "Training held at Shah and Anchor Kutchhi Engineering College",
     ],
   },
   {
@@ -87,17 +87,17 @@ const certificates: Certificate[] = [
     issuer: "University of Mumbai",
     imageUrl: "/images/certificates/Techno-connect_image.jpeg",
     date: "2026",
-    description: "Built a Smart Air Quality Monitoring & Purification System — both software dashboard and hardware unit — for real-time air quality tracking and automated purification.",
-    longDescription: "Presented an IoT-Based Smart Air Quality Monitoring and Purification System at the Robotics Techno-Connect Competition organized by the University of Mumbai in collaboration with Janyu Technologies. The project combined both software and hardware — a sensor-driven hardware unit for real-time air quality data collection and a software dashboard for live monitoring, analytics, and automated purification control. The system monitored PM2.5, CO2, temperature, and humidity levels, triggering purification mechanisms automatically when air quality dropped below safe thresholds.",
+    description: "An IoT air-quality system with a hardware sensor unit and a live software dashboard, built for the University of Mumbai's Robotics Techno-Connect.",
+    longDescription: "Presented at the Robotics Techno-Connect Competition organized by the University of Mumbai with Janyu Technologies. We built both halves of the system: a sensor-driven hardware unit collecting real-time air quality data, and a software dashboard for live monitoring and analytics. The unit tracked PM2.5, CO2, temperature, and humidity, and triggered purification automatically when readings dropped below safe thresholds.",
     credentialUrl: "/images/certificates/Techno-Connect.jpg",
     category: "Hackathon",
     color: "blue",
     highlights: [
-      "Designed and built a complete IoT-based air quality system — both hardware and software",
-      "Hardware unit with sensors for PM2.5, CO2, temperature, and humidity monitoring",
-      "Software dashboard for real-time data visualization and analytics",
-      "Automated purification trigger when air quality drops below safe levels",
-      "Presented at University of Mumbai in collaboration with Janyu Technologies",
+      "Built both the hardware unit and the software dashboard",
+      "Tracked PM2.5, CO2, temperature, and humidity in real time",
+      "Visualised live air-quality data and analytics",
+      "Triggered purification automatically below safe thresholds",
+      "Presented at University of Mumbai with Janyu Technologies",
     ],
   },
   {
@@ -106,16 +106,16 @@ const certificates: Certificate[] = [
     issuer: "Indian Space Research Organisation (ISRO)",
     imageUrl: "/images/certificates/ISRO-image.jpg",
     date: "2026",
-    description: "Participated in ISRO Hackathon 2026, developing innovative solutions for space technology challenges organized by the Indian Space Research Organisation.",
-    longDescription: "Competed in the ISRO Hackathon 2026, a prestigious national-level hackathon organized by the Indian Space Research Organisation. The event challenged participants to develop innovative solutions addressing real-world space technology problems. Working alongside top engineering talent from across India, our team built a prototype demonstrating technical capabilities in space applications within the hackathon timeframe.",
+    description: "A national-level ISRO hackathon where we turned a space-technology problem into a working prototype under deadline.",
+    longDescription: "Competed in the ISRO Hackathon 2026, a national-level event organized by the Indian Space Research Organisation. The brief centred on real-world space technology challenges, and our team built a prototype to demonstrate our approach within the hackathon window. It was a reminder that hard problems are usually systems problems — data, constraints, and trade-offs.",
     credentialUrl: "/images/certificates/ISRO Hackathon 2026 Certificate.pdf",
     category: "Hackathon",
     color: "orange",
     highlights: [
-      "Competed in ISRO's national-level hackathon for space technology innovation",
-      "Developed solutions addressing real-world space technology challenges",
-      "Collaborated with top engineering talent from across India",
-      "Built a working prototype within the hackathon timeframe",
+      "Competed in ISRO's national-level hackathon",
+      "Worked on real-world space technology challenges",
+      "Built a working prototype within the hackathon window",
+      "Collaborated with engineering talent from across India",
       "Organized by the Indian Space Research Organisation (ISRO)",
     ],
   },
@@ -125,16 +125,16 @@ const certificates: Certificate[] = [
     issuer: "Frontend Arena",
     imageUrl: "/images/certificates/Frontend-Arena Certificate.png",
     date: "2026",
-    description: "Completed the Frontend Arena certification program, demonstrating proficiency in modern frontend development practices and technologies.",
-    longDescription: "Successfully completed the Frontend Arena certification program, a comprehensive training and assessment covering modern frontend development. The program validated expertise in building responsive, performant, and accessible web applications using industry-standard tools and frameworks.",
+    description: "A frontend certification that validated the fundamentals I use daily: responsive layout, accessibility, and performant interfaces.",
+    longDescription: "Completed the Frontend Arena certification program, a training and assessment focused on modern frontend development. The material covered building responsive, performant, and accessible web applications with industry-standard tools and frameworks — the same fundamentals I apply in day-to-day work.",
     credentialUrl: "/images/certificates/Frontend-Arena Certificate.png",
     category: "Certification",
     color: "emerald",
     highlights: [
-      "Completed Frontend Arena certification program",
-      "Demonstrated proficiency in modern frontend development",
-      "Validated skills in responsive and accessible web development",
-      "Covered industry-standard tools and frameworks",
+      "Completed the Frontend Arena certification program",
+      "Covered modern frontend development practices",
+      "Validated responsive and accessible web development skills",
+      "Worked with industry-standard tools and frameworks",
       "Certified by Frontend Arena",
     ],
   },
@@ -144,16 +144,16 @@ const certificates: Certificate[] = [
     issuer: "SIES College of Arts, Science & Commerce",
     imageUrl: "/images/certificates/SIES College Photo.jpeg",
     date: "2026",
-    description: "Participated in the SIES College Hackathon, building innovative solutions and collaborating with peers in a competitive hackathon environment.",
-    longDescription: "Participated in the SIES College Hackathon organized by SIES College of Arts, Science & Commerce. The hackathon provided a platform to showcase technical skills, creativity, and problem-solving abilities while working on real-world challenges in a time-constrained environment. Collaborated with team members to build a working prototype and presented the solution to judges.",
+    description: "A fast-paced campus hackathon where the goal was simple: build something real, present it clearly, and defend the decisions.",
+    longDescription: "Participated in the SIES College Hackathon organized by SIES College of Arts, Science & Commerce. The format rewarded teams who could move from idea to working prototype quickly, then explain their choices to a panel. Our team split the build, kept scope tight, and presented the result to judges and industry experts.",
     credentialUrl: "/images/certificates/SIES College Hackathon Certificate.jpeg",
     category: "Hackathon",
     color: "violet",
     highlights: [
-      "Participated in SIES College Hackathon",
-      "Built innovative solutions under time constraints",
-      "Collaborated with team members on a working prototype",
-      "Presented solution to judges and industry experts",
+      "Competed in the SIES College Hackathon",
+      "Built a working prototype under time constraints",
+      "Split the build across the team and kept scope tight",
+      "Presented the solution to judges and industry experts",
       "Organized by SIES College of Arts, Science & Commerce",
     ],
   },
@@ -163,16 +163,16 @@ const certificates: Certificate[] = [
     issuer: "IIM Indore",
     imageUrl: "/images/certificates/IIM Indore.jpg",
     date: "2026",
-    description: "Placed 4th at Epinoia, a national-level hackathon organized by IIM Indore, finishing among the Top 9 national finalists.",
-    longDescription: "Competed in Epinoia, a national-level hackathon organized by Manlit, Atharv Ranbhoomi and IIM Indore. Out of a highly competitive field, our team secured 4th place and was recognized as one of the Top 9 national finalists. The event challenged participants to solve real-world business and technology problems, presenting solutions to a panel of judges from IIM Indore.",
+    description: "4th place at IIM Indore's Epinoia and a Top 9 national finalist spot — earned by solving business problems with technology.",
+    longDescription: "Epinoia, organized by Manlit, Atharv Ranbhoomi and IIM Indore, put teams in front of real business and technology problems. Our team placed 4th and was named one of the Top 9 national finalists, presenting the solution to judges from IIM Indore.",
     credentialUrl: "/images/certificates/IIM Indore Certificate.jpeg",
     category: "Hackathon",
     color: "red",
     highlights: [
-      "Secured 4th place at Epinoia national-level hackathon",
-      "Recognized among the Top 9 national finalists",
+      "Placed 4th at the Epinoia national-level hackathon",
+      "Named among the Top 9 national finalists",
       "Organized by Manlit, Atharv Ranbhoomi and IIM Indore",
-      "Solved real-world business and technology challenges",
+      "Solved real-world business and technology problems",
       "Presented the solution to judges from IIM Indore",
     ],
   },
@@ -183,7 +183,7 @@ export default function CertificatesMarquee() {
 
   return (
     <>
-      <section id="experience" className="relative py-24 px-6 md:px-12 overflow-hidden">
+      <section id="certificates" className="relative py-24 px-6 md:px-12 overflow-hidden">
         {/* Background Glow */}
         <div className="absolute top-1/3 right-0 w-[600px] h-[600px] rounded-full bg-accent/5 blur-[120px] pointer-events-none" />
 
@@ -196,10 +196,10 @@ export default function CertificatesMarquee() {
         >
           <motion.div variants={fadeInUp} className="mb-16">
             <span className="text-accent font-label text-label-lg uppercase tracking-widest block mb-4">
-              Experience
+              Achievements
             </span>
             <h2 className="font-display text-display-lg md:text-display-xl text-primary">
-              Certificates & Achievements
+              Proof of Work
             </h2>
           </motion.div>
 

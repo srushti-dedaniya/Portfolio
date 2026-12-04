@@ -32,19 +32,19 @@ export const skillCategories: SkillCategory[] = [
     skills: ["Git", "GitHub", "VS Code", "Android Studio", "Postman", "Figma", "Vercel"],
   },
   {
-    category: "Core Computer Science",
+    category: "CS Fundamentals",
     icon: "school",
     skills: ["Data Structures & Algorithms", "Object-Oriented Programming (OOP)", "Database Management Systems (DBMS)", "Operating Systems", "Computer Networks"],
   },
   {
-    category: "Management Skills",
+    category: "Leadership & Events",
     icon: "groups",
     skills: [
-      "Core Organizer - TATTVA (Student Project Showcase)",
-      "Hackathon Organizer - CREATHON",
-      "University Fair - International Exposure Event",
-      "HR Meet 3.O - Industry Interaction Event",
-      "Hackathon Participant",
+      "TATTVA — Core Organizer",
+      "CREATHON — Hackathon Organizer",
+      "University Fair — Organizing Team",
+      "HR Meet 3.O — Organizing Team",
+      "6+ Hackathons — Participant",
     ],
   },
 ];

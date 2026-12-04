@@ -23,7 +23,7 @@ export default function Loader() {
           transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
         />
         <motion.span
-          className="font-label-md text-primary tracking-[0.3em] uppercase"
+          className="font-label text-label-md text-primary tracking-[0.3em] uppercase"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}

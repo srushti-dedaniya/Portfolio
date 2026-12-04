@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { staggerContainer, fadeInUp } from "@/lib/animations";
 
@@ -21,9 +22,9 @@ const floatingIcons = [
 
 const codeLines = [
   "const developer = new Srushti();",
-  "developer.build({ clean: true });",
-  "developer.solve(realProblems);",
-  "await developer.deploy();",
+  "developer.build(realProducts);",
+  "developer.debug(theHardParts);",
+  "await developer.ship();",
 ];
 
 export default function Hero() {
@@ -78,7 +79,7 @@ export default function Hero() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                Full-Stack Developer
+                Srushti Dedaniya — Full-Stack Developer
               </motion.span>
               <h1 className="font-display text-display-lg md:text-display-xl lg:text-[5.5rem] leading-[1.05] tracking-tight text-primary">
                 <motion.span
@@ -86,7 +87,7 @@ export default function Hero() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.3 }}
                 >
-                  Hi, I&apos;m
+                  Rough idea.
                 </motion.span>
                 <br />
                 <motion.span
@@ -95,7 +96,7 @@ export default function Hero() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.5 }}
                 >
-                  Srushti
+                  Clear system.
                 </motion.span>
                 <br />
                 <motion.span
@@ -103,7 +104,7 @@ export default function Hero() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.7 }}
                 >
-                  Dedaniya
+                  Real product.
                 </motion.span>
               </h1>
             </motion.div>
@@ -112,8 +113,11 @@ export default function Hero() {
               variants={fadeInUp}
               className="text-secondary text-body-xl max-w-lg leading-relaxed"
             >
-              I build clean, fast, and user-friendly websites and apps. Passionate
-              about full-stack development and solving real problems with code.
+              I&apos;m Srushti — a Computer Engineering student who builds
+              full-stack web and Android products. I like the unglamorous
+              middle: the bug you can&apos;t reproduce, the query that slows
+              down, the edge case nobody planned for. That&apos;s where an idea
+              becomes something people can use.
             </motion.p>
 
             <motion.div
@@ -124,9 +128,9 @@ export default function Hero() {
                 <span className="material-symbols-outlined text-lg">download</span>
                 Download Resume
               </a>
-              <a href="#projects" className="btn-outline">
-                View Projects
-              </a>
+              <Link href="/projects" className="btn-outline">
+                See the Builds
+              </Link>
             </motion.div>
           </div>
 
