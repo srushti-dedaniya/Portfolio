@@ -1,27 +1,30 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Manrope, Sora } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageTransition from "@/components/layout/PageTransition";
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const spaceGrotesk = localFont({
+  src: "./fonts/SpaceGrotesk-Variable.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-space-grotesk",
   display: "swap",
 });
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const manrope = localFont({
+  src: "./fonts/Manrope-Variable.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-manrope",
   display: "swap",
 });
 
-const sora = Sora({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const sora = localFont({
+  src: "./fonts/Sora-Variable.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-sora",
   display: "swap",
 });
