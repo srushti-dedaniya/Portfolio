@@ -47,12 +47,20 @@ export default function AchievementsPreview() {
               className="bento-card overflow-hidden flex flex-col group"
             >
               <div className="relative h-48 overflow-hidden">
-                <img
-                  src={cert.imageUrl}
-                  alt={cert.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                />
+                {cert.imageUrl ? (
+                  <img
+                    src={cert.imageUrl}
+                    alt={cert.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                ) : (
+                  <div className="w-full h-full bg-gradient-to-br from-accent/25 via-accent/10 to-transparent flex items-center justify-center">
+                    <span className="material-symbols-outlined text-6xl text-accent/30">
+                      workspace_premium
+                    </span>
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent" />
                 <span className="absolute top-4 left-4 px-3 py-1.5 rounded-full bg-black/50 backdrop-blur-sm text-accent text-xs font-semibold uppercase tracking-wider border border-accent/20">
                   {cert.category}

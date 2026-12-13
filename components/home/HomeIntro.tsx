@@ -6,8 +6,8 @@ import { staggerContainer, fadeInUp } from "@/lib/animations";
 
 const highlights = [
   { label: "Core Focus", value: "Full-Stack" },
-  { label: "Projects Built", value: "6" },
-  { label: "Hackathons Entered", value: "6" },
+  { label: "Projects Built", value: "8" },
+  { label: "Hackathons Entered", value: "8" },
   { label: "Based In", value: "Mumbai" },
 ];
 

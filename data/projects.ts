@@ -2,27 +2,44 @@ import { Project } from "@/types/project";
 
 export const projects: Project[] = [
   {
-    id: "4",
-    title: "FrameInGoa",
-    slug: "frameingoa",
-    tagline: "A photo booth that lives in the browser.",
+    id: "8",
+    title: "Civic-Eye",
+    slug: "civic-eye",
+    tagline: "Report a civic issue. Follow it until it is resolved.",
     description:
-      "A browser-based identity generator for Hacker House Goa 2026 — upload a photo, get a branded profile frame and Builder ID card, export both as sharp PNGs.",
+      "A civic-tech platform for reporting public issues and tracking complaint resolution through a structured workflow.",
     longDescription:
-      "FrameInGoa started as a hackathon side quest and turned into a genuinely local-first tool. Builders upload a photo and generate a 1080x1080 profile frame with glass caption bars, corner brackets, palm-leaf details, and a grain overlay, plus a Builder ID card with a randomized number and title. Everything runs in the browser: html2canvas renders the exports at 2x supersampling so the PNGs stay crisp, and a pre-filled X share post is generated from the configured app URL. No accounts, no uploads, no backend.",
-    imageUrl: "/images/certificates/FrameInGoa.jpg",
-    imageAlt: "FrameInGoa Builder Identity Generator",
+      "Civic-Eye gives citizens and administrators a shared system for civic issues. Citizens report public problems and follow their progress, while administrators review submissions through dashboards with complaint tracking. Built as a responsive web application, it replaces scattered complaints with a structured resolution workflow that both sides can see.",
+    imageAlt: "Civic-Eye Civic Issue Reporting Platform",
     status: "Completed",
-    techStack: ["React", "Vite", "Tailwind CSS", "Framer Motion", "React Router", "html2canvas", "React Dropzone"],
-    category: "Frontend Tool",
+    techStack: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "Tailwind CSS"],
+    category: "Full-Stack Platform",
     featured: true,
-    color: "purple",
+    color: "emerald",
     stats: [
-      { label: "Assets", value: "2" },
-      { label: "Export", value: "2x" },
+      { label: "AETHER", value: "1st Runner-Up" },
+      { label: "Ranking", value: "Top 15" },
     ],
-    githubUrl: "https://github.com/NaikAkshata30/HHGOA",
-    liveUrl: "https://hhgoa-task1-swart.vercel.app/",
+  },
+  {
+    id: "9",
+    title: "JeevanDoot",
+    slug: "jeevandoot",
+    tagline: "AI-assisted healthcare for the last mile.",
+    description:
+      "An AI-powered healthcare platform supporting rural healthcare access, patient-care workflows, and appointment management.",
+    longDescription:
+      "JeevanDoot brings healthcare access closer to rural communities with an AI-assisted platform for patient-care workflows and appointment management. Its AI task-agent architecture runs on authenticated APIs with allow-listed tools, permission checks, and confirmation flows for sensitive actions, so automation stays useful without ever acting unchecked.",
+    imageAlt: "JeevanDoot AI-Powered Healthcare Platform",
+    status: "Completed",
+    techStack: ["React.js", "Node.js", "Express.js", "AI Agents", "REST APIs", "Tailwind CSS"],
+    category: "AI Platform",
+    featured: true,
+    color: "blue",
+    stats: [
+      { label: "AI", value: "Task Agent" },
+      { label: "Security", value: "Permissioned" },
+    ],
   },
   {
     id: "6",
@@ -46,6 +63,29 @@ export const projects: Project[] = [
     ],
     githubUrl: "https://github.com/srushti-dedaniya/TaskNest.git",
     liveUrl: "https://task-nest-sage.vercel.app/",
+  },
+  {
+    id: "4",
+    title: "FrameInGoa",
+    slug: "frameingoa",
+    tagline: "A photo booth that lives in the browser.",
+    description:
+      "A browser-based identity generator for Hacker House Goa 2026 — upload a photo, get a branded profile frame and Builder ID card, export both as sharp PNGs.",
+    longDescription:
+      "FrameInGoa started as a hackathon side quest and turned into a genuinely local-first tool. Builders upload a photo and generate a 1080x1080 profile frame with glass caption bars, corner brackets, palm-leaf details, and a grain overlay, plus a Builder ID card with a randomized number and title. Everything runs in the browser: html2canvas renders the exports at 2x supersampling so the PNGs stay crisp, and a pre-filled X share post is generated from the configured app URL. No accounts, no uploads, no backend.",
+    imageUrl: "/images/certificates/FrameInGoa.jpg",
+    imageAlt: "FrameInGoa Builder Identity Generator",
+    status: "Completed",
+    techStack: ["React", "Vite", "Tailwind CSS", "Framer Motion", "React Router", "html2canvas", "React Dropzone"],
+    category: "Frontend Tool",
+    featured: true,
+    color: "purple",
+    stats: [
+      { label: "Assets", value: "2" },
+      { label: "Export", value: "2x" },
+    ],
+    githubUrl: "https://github.com/NaikAkshata30/HHGOA",
+    liveUrl: "https://hhgoa-task1-swart.vercel.app/",
   },
   {
     id: "1",

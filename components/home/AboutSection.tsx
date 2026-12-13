@@ -7,11 +7,11 @@ import { education } from "@/data/education";
 
 const interests = [
   { icon: "code", label: "Full-Stack Web" },
-  { icon: "phone_android", label: "Android Apps" },
+  { icon: "location_city", label: "Civic Tech" },
   { icon: "psychology", label: "Applied AI" },
   { icon: "query_stats", label: "Machine Learning" },
   { icon: "translate", label: "NLP" },
-  { icon: "sensors", label: "IoT" },
+  { icon: "phone_android", label: "Android Apps" },
 ];
 
 const journeyIcons = ["school", "science", "terminal", "web", "rocket_launch"];
@@ -65,10 +65,10 @@ export default function AboutSection() {
             {/* Quick Stats below image */}
             <motion.div variants={fadeInUp} className="grid grid-cols-2 gap-4 mt-6">
               {[
-                { label: "Projects Built", value: "6" },
-                { label: "Hackathons Entered", value: "6" },
+                { label: "Projects Built", value: "8" },
+                { label: "Hackathons Entered", value: "8" },
                 { label: "Core Technologies", value: "10+" },
-                { label: "Certifications", value: "2" },
+                { label: "Average SGPA", value: "9.17" },
               ].map((stat) => (
                 <motion.div
                   key={stat.label}
@@ -114,10 +114,11 @@ export default function AboutSection() {
                 the failed request, the query that gets slow once real data shows up.
               </p>
               <p className="text-secondary text-body-lg leading-relaxed">
-                I&apos;ve built full-stack platforms, an Android app for local repair
-                shops, and AI tools for urban heat and ocean awareness. I&apos;ve also
-                spent plenty of weekends in hackathons, where scope is tight, feedback
-                is immediate, and shipping beats perfection.
+                I&apos;ve built full-stack platforms like Civic-Eye and JeevanDoot,
+                an Android app for local repair shops, and AI tools for urban heat and
+                ocean awareness. I&apos;ve also spent plenty of weekends in hackathons,
+                where scope is tight, feedback is immediate, and shipping beats
+                perfection.
               </p>
               <p className="text-secondary text-body-lg leading-relaxed">
                 I&apos;m still at the beginning, and that&apos;s the part I enjoy

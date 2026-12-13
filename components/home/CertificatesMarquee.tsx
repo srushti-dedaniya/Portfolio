@@ -9,7 +9,7 @@ export interface Certificate {
   id: string;
   title: string;
   issuer: string;
-  imageUrl: string;
+  imageUrl?: string;
   date: string;
   description: string;
   longDescription: string;
@@ -20,6 +20,24 @@ export interface Certificate {
 }
 
 export const certificates: Certificate[] = [
+  {
+    id: "9",
+    title: "AETHER HackConquest 2026 — 1st Runner-Up",
+    issuer: "AETHER HackConquest",
+    date: "2026",
+    description:
+      "1st Runner-Up among the Top 15 teams from 1,300+ registrations, with an INR 6,000 prize for Civic-Eye.",
+    longDescription:
+      "At AETHER HackConquest 2026, our team placed 1st Runner-Up after finishing among the Top 15 teams selected from more than 1,300 registrations. We won an INR 6,000 prize for Civic-Eye, our civic issue reporting platform that lets citizens report public problems and track their resolution through a structured workflow.",
+    category: "Hackathon",
+    color: "emerald",
+    highlights: [
+      "1st Runner-Up at AETHER HackConquest 2026",
+      "Ranked among the Top 15 teams from 1,300+ registrations",
+      "Won an INR 6,000 prize for Civic-Eye",
+      "Built a civic issue reporting and resolution workflow",
+    ],
+  },
   {
     id: "1",
     title: "HackFusion 2026",
@@ -46,18 +64,18 @@ export const certificates: Certificate[] = [
     imageUrl: "/images/certificates/Codeamble_image.jpeg",
     date: "2026",
     description:
-      "A national-level 24-hour innovation marathon that took us from an online technical blueprint to a live finale in Navi Mumbai.",
+      "Cleared Round 2 of Codeamble 2026 with SwasthyaLink, an offline-first AI healthcare platform, finishing at the live finale in Navi Mumbai.",
     longDescription:
-      "Codeamble 2026, organized by the Zone of Engineering Innovators (ZEN), ran a multi-stage funnel: an online technical blueprinting round first, then a 24-hour physical finale at A. C. Patil College of Engineering in Kharghar, Navi Mumbai. Our team carried a working prototype through the full process, competing against 120+ teams from across India with a ₹5,00,000+ prize pool on the line.",
+      "Codeamble 2026, organized by the Zone of Engineering Innovators (ZEN), ran a multi-stage funnel: an online technical blueprinting round first, then a 24-hour physical finale at A. C. Patil College of Engineering in Kharghar, Navi Mumbai. Our team reached Round 2 with SwasthyaLink, an offline-first AI healthcare platform, contributing the frontend interfaces. We competed against 120+ teams from across India with a ₹5,00,000+ prize pool on the line.",
     credentialUrl: "/images/certificates/Codeamble.jpg",
     category: "Hackathon",
     color: "purple",
     highlights: [
-      "Competed in a national-level 24-hour hackathon",
+      "Reached Round 2 of a national-level 24-hour hackathon",
+      "Contributed frontend interfaces to SwasthyaLink",
+      "Built an offline-first AI healthcare platform",
       "Cleared the online round and the offline grand finale in Navi Mumbai",
-      "Built a working prototype inside the 24-hour marathon",
       "Competed against 120+ teams from across India",
-      "Organized by Zone of Engineering Innovators (ZEN)",
     ],
   },
   {
@@ -106,36 +124,36 @@ export const certificates: Certificate[] = [
     issuer: "Indian Space Research Organisation (ISRO)",
     imageUrl: "/images/certificates/ISRO-image.jpg",
     date: "2026",
-    description: "A national-level ISRO hackathon where we turned a space-technology problem into a working prototype under deadline.",
-    longDescription: "Competed in the ISRO Hackathon 2026, a national-level event organized by the Indian Space Research Organisation. The brief centred on real-world space technology challenges, and our team built a prototype to demonstrate our approach within the hackathon window. It was a reminder that hard problems are usually systems problems — data, constraints, and trade-offs.",
+    description: "A national-level ISRO hackathon where we built dashboards and environmental data visualizations for an urban heat mitigation solution.",
+    longDescription: "Competed in the ISRO Hackathon 2026, a national-level event organized by the Indian Space Research Organisation. Our team developed dashboards and environmental data visualizations for an urban heat mitigation solution, turning satellite and environmental data into decisions people could act on. It was a reminder that hard problems are usually systems problems — data, constraints, and trade-offs.",
     credentialUrl: "/images/certificates/ISRO Hackathon 2026 Certificate.pdf",
     category: "Hackathon",
     color: "orange",
     highlights: [
       "Competed in ISRO's national-level hackathon",
-      "Worked on real-world space technology challenges",
-      "Built a working prototype within the hackathon window",
-      "Collaborated with engineering talent from across India",
+      "Built dashboards for an urban heat mitigation solution",
+      "Created environmental data visualizations",
+      "Worked with satellite and environmental data",
       "Organized by the Indian Space Research Organisation (ISRO)",
     ],
   },
   {
     id: "6",
-    title: "Frontend Arena",
+    title: "Frontend Odyssey 2026 — Finalist",
     issuer: "Frontend Arena",
     imageUrl: "/images/certificates/Frontend-Arena Certificate.png",
     date: "2026",
-    description: "A frontend certification that validated the fundamentals I use daily: responsive layout, accessibility, and performant interfaces.",
-    longDescription: "Completed the Frontend Arena certification program, a training and assessment focused on modern frontend development. The material covered building responsive, performant, and accessible web applications with industry-standard tools and frameworks — the same fundamentals I apply in day-to-day work.",
+    description: "Selected as a finalist by Frontend Arena for frontend development and UI design.",
+    longDescription: "Frontend Odyssey 2026, run by Frontend Arena, selected finalists on the strength of their frontend development and UI design work. Being named a finalist was a validation of the fundamentals I use daily: responsive layout, accessible interfaces, and attention to the details users actually feel.",
     credentialUrl: "/images/certificates/Frontend-Arena Certificate.png",
     category: "Certification",
     color: "emerald",
     highlights: [
-      "Completed the Frontend Arena certification program",
-      "Covered modern frontend development practices",
+      "Named a finalist in Frontend Odyssey 2026",
+      "Selected by Frontend Arena for frontend development",
+      "Recognised for UI design work",
       "Validated responsive and accessible web development skills",
-      "Worked with industry-standard tools and frameworks",
-      "Certified by Frontend Arena",
+      "Focused on modern frontend development practices",
     ],
   },
   {
@@ -163,16 +181,16 @@ export const certificates: Certificate[] = [
     issuer: "IIM Indore",
     imageUrl: "/images/certificates/IIM Indore.jpg",
     date: "2026",
-    description: "4th place at IIM Indore's Epinoia and a Top 9 national finalist spot — earned by solving business problems with technology.",
-    longDescription: "Epinoia, organized by Manlit, Atharv Ranbhoomi and IIM Indore, put teams in front of real business and technology problems. Our team placed 4th and was named one of the Top 9 national finalists, presenting the solution to judges from IIM Indore.",
+    description: "4th place at IIM Indore's Epinoia as part of Team Hula Hoops, competing as a national finalist at Atharv Ranbhoomi '26.",
+    longDescription: "Epinoia, organized by Manlit, Atharv Ranbhoomi and IIM Indore, put teams in front of real business and technology problems. Competing as part of Team Hula Hoops, we placed 4th and finished as national finalists at Atharv Ranbhoomi '26, presenting the solution to judges from IIM Indore.",
     credentialUrl: "/images/certificates/IIM Indore Certificate.jpeg",
     category: "Hackathon",
     color: "red",
     highlights: [
       "Placed 4th at the Epinoia national-level hackathon",
-      "Named among the Top 9 national finalists",
+      "Finished as a national finalist at Atharv Ranbhoomi '26",
+      "Competed as part of Team Hula Hoops",
       "Organized by Manlit, Atharv Ranbhoomi and IIM Indore",
-      "Solved real-world business and technology problems",
       "Presented the solution to judges from IIM Indore",
     ],
   },
@@ -331,16 +349,18 @@ export default function CertificatesMarquee() {
                         </div>
 
                         {/* Download Button */}
-                        <motion.a
-                          href={cert.credentialUrl}
-                          download
-                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-accent/15 text-accent text-body-sm font-semibold border border-accent/20 hover:bg-accent/25 hover:border-accent/40 transition-all duration-300"
-                          whileHover={{ scale: 1.03 }}
-                          whileTap={{ scale: 0.97 }}
-                        >
-                          <span className="material-symbols-outlined text-lg">download</span>
-                          Download Certificate
-                        </motion.a>
+                        {cert.credentialUrl && (
+                          <motion.a
+                            href={cert.credentialUrl}
+                            download
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-accent/15 text-accent text-body-sm font-semibold border border-accent/20 hover:bg-accent/25 hover:border-accent/40 transition-all duration-300"
+                            whileHover={{ scale: 1.03 }}
+                            whileTap={{ scale: 0.97 }}
+                          >
+                            <span className="material-symbols-outlined text-lg">download</span>
+                            Download Certificate
+                          </motion.a>
+                        )}
 
                         {/* Bottom accent line */}
                         <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-accent/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

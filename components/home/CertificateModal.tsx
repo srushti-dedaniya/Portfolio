@@ -14,6 +14,8 @@ const colorMap: Record<string, string> = {
   purple: "from-purple-500/20 to-purple-600/5",
   red: "from-red-500/20 to-red-600/5",
   emerald: "from-emerald-500/20 to-emerald-600/5",
+  orange: "from-orange-500/20 to-orange-600/5",
+  violet: "from-violet-500/20 to-violet-600/5",
 };
 
 const categoryColorMap: Record<string, string> = {

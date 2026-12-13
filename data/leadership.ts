@@ -18,7 +18,7 @@ export const leadership: LeadershipItem[] = [
     role: "Hackathon Organizer",
     title: "CREATHON",
     description:
-      "Co-managed CREATHON, the college hackathon — handling registration, promotions, and participant coordination.",
+      "Co-managed CREATHON, a college hackathon with a $50,000 prize pool — handling registration, promotions, and participant coordination.",
   },
   {
     id: "3",

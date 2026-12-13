@@ -2,13 +2,13 @@ import { Education } from "@/types/project";
 
 export const education: Education[] = [
   {
-    institution: "Shah and Anchor Kutchhi Engineering College",
-    degree: "Bachelor of Engineering",
-    field: "Computer Science and Engineering",
+    institution: "Shah & Anchor Kutchhi College of Engineering",
+    degree: "B.Tech",
+    field: "Computer Engineering",
     startDate: "2024",
     endDate: "2028",
     description:
-      "Learning the fundamentals in class, then testing them in projects, hackathons, and the Coding Club. Most of what I know came from building after hours.",
+      "Average SGPA: 9.17. Learning the fundamentals in class, then testing them in projects, hackathons, and the Coding Club. Most of what I know came from building after hours.",
   },
   {
     institution: "KJ Somaiya College of Science and Commerce",

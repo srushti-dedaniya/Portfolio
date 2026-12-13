@@ -5,7 +5,7 @@ export interface Project {
   tagline?: string;
   description: string;
   longDescription: string;
-  imageUrl: string;
+  imageUrl?: string;
   imageAlt: string;
   status?: "Live" | "In Development" | "Completed";
   techStack: string[];
